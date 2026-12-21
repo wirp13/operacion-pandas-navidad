@@ -1,0 +1,11 @@
+id_evidencia,hora,zona,tipo,descripcion,detalle_clave
+E01,21:40,Cuadro eléctrico,Sistema de cámaras,Las cámaras dejan de grabar entre las 21:40 y las 22:00,Desconexión manual desde el cuadro
+E02,21:45,Cuadro eléctrico,Marcas de herramienta,Marcas recientes en los tornillos del cuadro eléctrico,Compatibles con un destornillador aislado VDE-1000
+E03,21:49,Sala Diamante,Sensor de vitrina,El sensor de peso de la vitrina registra la retirada del diamante,La vitrina no fue forzada
+E04,22:05,Sala Diamante,Huella de guante,Huella parcial de guante de nitrilo azul junto a la vitrina,Guantes de uso común en limpieza y mantenimiento
+E04,22:05,Sala Diamante,Huella de guante,Huella parcial de guante de nitrilo azul junto a la vitrina,Guantes de uso común en limpieza y mantenimiento
+E05,21:44,Pasillo norte,Testimonio,Un visitante vio a una persona con mono de trabajo gris; no le vio la cara,El mono gris es el uniforme de Voltia Servicios
+E06,21:20,Recepción,Informe técnico,Varios lectores de tarjetas fallaron durante la noche,Explica registros sin identificador en recepción y cafetería
+E07,22:12,Sala Diamante,Inspección,No hay cristales rotos ni signos de entrada forzada,Quien entró usó una tarjeta válida
+E08,20:35,Zona de mantenimiento,Registro de instalación,La empresa Voltia Servicios instaló el sistema de cámaras hace tres meses,Su personal conoce el cuadro eléctrico y el sistema de tarjetas
+E09,22:20,Vestuarios,Inspección,Sin objetos del robo en taquillas ni uniformes de limpieza,Nada vincula al personal de limpieza con la vitrina

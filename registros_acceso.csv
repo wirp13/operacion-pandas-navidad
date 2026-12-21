@@ -1,0 +1,42 @@
+id_registro,tarjeta_id,id_sospechoso,zona,hora,movimiento
+A001,T-207,S01,Recepción,19:50,entrada
+A002,T-207,S01,Zona de mantenimiento,20:55,entrada
+A003,T-208,S05,Recepción,20:30,salida
+A004,T-032,S06,Laboratorio,19:40,entrada
+A005,T-032,S06,Recepción,20:50,salida
+A006,T-001,S03,Oficina de seguridad,20:00,entrada
+A007,T-045,S04,Sala de servidores,20:15,entrada
+A008,T-002,S07,Sala Diamante,21:10,entrada
+A008,T-002,S07,Sala Diamante,21:10,entrada
+A008,T-002,S07,Sala Diamante,21:10,entrada
+A009,T-002,S07,Sala de esculturas,21:25,entrada
+A010,T-002,S07,Pasillo norte,21:58,entrada
+A011,V-882,S12,Cafetería,21:05,entrada
+A011,V-882,S12,Cafetería,21:05,entrada
+A012,V-881,S11,Sala Diamante,20:58,entrada
+A013,V-881,S11,Recepción,21:20,salida
+A014,T-060,S09,Sala de exposiciones,21:00,entrada
+A015,T-060,S09,Recepción,21:30,salida
+A016,T-033,S10,Sala de exposiciones,21:12,entrada
+A017,T-114,S02,Cafetería,21:30,entrada
+A018,T-115,S19,Cafetería,21:32,entrada
+A019,T-114,S02,Cuadro eléctrico,21:38,entrada
+A020,T-114,S02,Sala Diamante,21:47,entrada
+A021,T-114,S02,Vestuarios,21:48,entrada
+A022,T-114,S02,Sala Diamante,21:52,salida
+A023,T-114,S02,Vestuarios,21:55,salida
+A024,,,Recepción,21:20,entrada
+A025,,,Pasillo norte,21:44,entrada
+A026,,,Cafetería,20:58,entrada
+A027,,,Recepción,22:03,salida
+A028,T-207,S01,Aparcamiento,22:08,salida
+A029,T-114,S02,Recepción,22:10,salida
+A030,T-210,S18,Planta técnica,21:15,entrada
+A031,T-210,S18,Recepción,21:50,salida
+A032,T-003,S08,Despacho dirección,20:40,entrada
+A033,T-034,S15,Despacho dirección,20:45,entrada
+A034,V-883,S14,Sala de esculturas,21:08,entrada
+A035,T-080,S20,Archivo,20:50,entrada
+A036,T-300,S22,Aparcamiento,21:40,entrada
+A037,T-070,S13,Recepción,20:30,entrada
+A038,V-887,S24,Tienda,21:02,entrada

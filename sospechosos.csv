@@ -1,0 +1,28 @@
+id_sospechoso,nombre,rol,empresa,edad,anos_experiencia,coartada,hora_salida_declarada,tarjeta_id,herramienta_habitual,acceso_sistema_tarjetas
+S01,Leticia Mora,Electricista subcontratada,Voltia Servicios,38.0,12.0,Salí a las 21:15 y me fui a casa,21:15,T-207,Destornillador aislado VDE-1000,Sí
+S02,Marta Quintana,Limpiadora,Museo,45.0,8.0,Estaba en los vestuarios preparando mi salida,22:10,T-114,Ninguna,No
+S03,Andrés Robles,Jefe de seguridad,Museo,52.0,20.0,En la oficina de seguridad toda la noche,22:30,T-001,Ninguna,Sí
+S04,Iván Serra,Técnico informático,Museo,31.0,6.0,En la sala de servidores actualizando el sistema,22:20,T-045,Kit de red,Sí
+S05,Jorge Pardo,Electricista,Voltia Servicios,44.0,15.0,En casa desde las 20:30 (verificado por su familia),20:30,T-208,Destornillador aislado VDE-500,No
+S06,Lucía Ferrer,Restauradora,Museo,39.0,11.0,En el laboratorio hasta las 20:50,20:50,T-032,Pinceles y lupa,No
+S07,Raúl Nieto,Vigilante nocturno,SegurTotal,36.0,9.0,Haciendo rondas por las salas,22:30,T-002,Ninguna,No
+S08,Carmen Vega,Directora del museo,Museo,58.0,25.0,En mi despacho con la comisaria de la exposición,22:00,T-003,Ninguna,Sí
+S09,Pablo Ortiz,Guía,Museo,29.0,4.0,Con el último grupo de visita guiada,21:30,T-060,Ninguna,No
+S10,Nuria Campos,Conservadora,Museo,47.0,18.0,Revisando piezas en la sala de exposiciones,21:45,T-033,Guantes de algodón,No
+S11,Óscar Beltrán,Visitante,,,,,21:20,V-881,Ninguna,No
+S12,Sara Lindqvist,Visitante,,33.0,,En la cafetería con una amiga,21:55,V-882,Ninguna,No
+S13,Beatriz Luna,Recepcionista,Museo,26.0,3.0,En recepción atendiendo la salida de visitantes,22:05,T-070,Ninguna,No
+S14,Marco Aurelio Gil,Fotógrafo,Estudio Prisma,41.0,14.0,Fotografiando la sala de esculturas,21:35,V-883,Cámara y trípode,No
+S15,Elena Vidal,Comisaria de la exposición,Museo,50.0,22.0,En el despacho de la directora,22:00,T-034,Ninguna,No
+S16,Tomás Rey,Visitante,,61.0,,Viendo la exposición temporal,,V-884,Ninguna,No
+S17,Alba Soler,Visitante,,,,,21:40,V-885,,No
+S18,Rubén Castro,Técnico de climatización,ClimaNorte,35.0,10.0,Revisando conductos en la planta técnica,21:50,T-210,Llave inglesa,No
+S19,Inés Duarte,Limpiadora,Museo,43.0,7.0,Limpiando la cafetería,22:10,T-115,Ninguna,No
+S20,Héctor Salas,Becario de archivo,Museo,23.0,1.0,Catalogando documentos en el archivo,21:25,T-080,Ninguna,No
+S21,Valeria Ríos,Catering,Sabores Eventos,30.0,,Recogiendo la cafetería,22:15,V-886,Ninguna,No
+S22,Samuel Adeyemi,Conductor de transporte,TransArte,48.0,16.0,Esperando en el aparcamiento,22:25,T-300,Ninguna,No
+S23,Clara Font,Administrativa,Museo,,5.0,,,T-090,Ninguna,No
+S24,Damián Wolf,Visitante,,37.0,,En la tienda del museo,21:18,V-887,,No
+,Aitana Prats,Visitante,,27.0,,En la sala de exposiciones,21:33,V-888,Ninguna,No
+,Yusuf Haddad,Visitante,,,,,21:29,V-889,Ninguna,No
+S07,Raúl Nieto,Vigilante nocturno,SegurTotal,36.0,9.0,Haciendo rondas por las salas,22:30,T-002,Ninguna,No
