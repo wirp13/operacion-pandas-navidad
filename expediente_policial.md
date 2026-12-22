@@ -10,8 +10,9 @@
 ## 1. Los hechos
 
 Era la noche grande del museo: gala de Navidad, villancicos en el vestíbulo y
-el diamante de cinco millones de euros coronando el árbol de la
-**Sala Diamante**, brillando más que la estrella del belén.
+el diamante de cinco millones de euros exhibido en su vitrina junto al
+gran árbol de la **Sala Diamante**, brillando más que la estrella que
+coronaba el árbol.
 
 A las **21:40** las luces del árbol parpadearon, el coro se quedó a media
 estrofa y las cámaras de seguridad dejaron de grabar. Veinte minutos después,

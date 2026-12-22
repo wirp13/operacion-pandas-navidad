@@ -10,11 +10,12 @@ un robo en la gala de Navidad de un museo.
 ## El caso
 
 La noche del **22 de diciembre**, durante la gala de Navidad del Museo de la
-Ciudad, el diamante de cinco millones de euros coronaba el árbol de la
-**Sala Diamante** entre villancicos y luces. Entre las **21:40 y las 22:00**
-las cámaras dejaron de grabar —las luces del árbol parpadearon y el coro se
-quedó a media estrofa— y, cuando la imagen volvió, el diamante ya no estaba.
-No hay cristales rotos: quien entró usó una tarjeta válida.
+Ciudad, el diamante de cinco millones de euros se exhibía en su vitrina
+junto al gran árbol de la **Sala Diamante**, entre villancicos y luces.
+Entre las **21:40 y las 22:00** las cámaras dejaron de grabar —las luces
+del árbol parpadearon y el coro se quedó a media estrofa— y, cuando la
+imagen volvió, la vitrina estaba vacía, sin un solo cristal roto: quien
+entró usó una tarjeta válida y abrió la vitrina sin forzarla.
 
 La policía os entrega tres archivos sucios: **27 sospechosos**, **41 registros
 de acceso** y **10 evidencias**, con nulos, duplicados y registros sin
